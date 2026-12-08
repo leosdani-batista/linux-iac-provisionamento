@@ -32,10 +32,7 @@ sudo -u carlos ls /ven
 O último comando deve retornar `Permission denied`.
 
 ## Limitações
-
 - O script é destinado ao primeiro provisionamento e não é idempotente.
-- A remoção de recursos anteriores ainda não foi implementada, para evitar exclusão acidental de dados.
 - Não são definidas senhas para os usuários.
-- A validação de sintaxe não substitui os testes de execução em uma máquina Linux.
 
 O modo 777 no diretório público atende ao exercício, mas não é uma recomendação geral de segurança para produção.
